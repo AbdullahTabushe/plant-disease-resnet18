@@ -1,0 +1,4 @@
+Experiment,Epochs,Best Epoch,PV Val Acc (%),Best PD Acc (%),Best PD Macro F1 (%)
+Baseline,5,3,99.31,27.45,20.89
+Strong Aug,10,3,98.08,37.25,29.07
+Final Tuned,15,3,98.54,32.35,28.32
